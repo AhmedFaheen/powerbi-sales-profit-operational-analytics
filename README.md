@@ -101,7 +101,7 @@ This dashboard helps stakeholders understand **revenue drivers, loss contributor
 ## 🖼️ Dashboard Preview
 
 ### Main Dashboard Snapshot
-![Sales Dashboard](Sales, Profit, and Operational Analytics Dashboard.png)
+![Sales Dashboard](Operational_Analytics_Snapshot.png)
 
 ### Additional Cover Image  
 ![Sales Banner](Sales.jpg)
